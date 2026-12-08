@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fluxio · 官方支持站</title>
+<style>
+  :root {
+    --bg: #0d0f14;
+    --card: #161a22;
+    --border: #242a36;
+    --text: #e8ecf3;
+    --muted: #98a3b5;
+    --accent: #5b8cff;
+    --accent-2: #7c5cff;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --border: #e3e7ef;
+      --text: #1a1d24;
+      --muted: #5d6779;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 24px 72px;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro SC", "PingFang SC", "Helvetica Neue", sans-serif;
+    display: flex;
+    justify-content: center;
+  }
+  main { width: 100%; max-width: 720px; }
+  .badge {
+    display: inline-block;
+    font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    padding: 4px 12px;
+    margin-bottom: 20px;
+  }
+  h1 { font-size: 40px; line-height: 1.2; margin: 0 0 12px; letter-spacing: -.02em; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 40px 0 16px; font-weight: 600; }
+  .lede { font-size: 18px; color: var(--muted); margin: 0 0 32px; }
+  .grid { display: grid; gap: 14px; }
+  a.card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color .18s ease, transform .18s ease;
+  }
+  a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  a.card strong { display: block; font-size: 17px; margin-bottom: 6px; }
+  a.card span { color: var(--muted); font-size: 14px; }
+  ul { padding-left: 20px; color: var(--muted); }
+  ul li { margin: 6px 0; }
+  code {
+    background: var(--card); border: 1px solid var(--border);
+    padding: 1px 6px; border-radius: 6px; font-size: 14px;
+  }
+  footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">Fluxio</span>
+  <h1>纯本地音视频转换</h1>
+  <p class="lede">
+    Mac App Store 上的 Fluxio 完全在本机运行 —— 文件不上传、不联网、不收集任何个人数据。
+  </p>
+
+  <h2>政策与支持</h2>
+  <div class="grid">
+    <a class="card" href="privacy">
+      <strong>隐私政策</strong>
+      <span>Mac App Store 审核用 · 说明我们不收集、不上传任何数据</span>
+    </a>
+    <a class="card" href="support">
+      <strong>技术支持与常见问题</strong>
+      <span>使用排查、Pro 买断说明、批量队列与硬件加速答疑</span>
+    </a>
+    <a class="card" href="https://github.com/yeyebang/Fluxio-Support/blob/main/CHANGELOG.md">
+      <strong>更新日志</strong>
+      <span>各版本功能与合规变更记录</span>
+    </a>
+  </div>
+
+  <h2>核心能力</h2>
+  <ul>
+    <li>视频：MP4、MOV、MKV、WebM、AVI、GIF</li>
+    <li>音频：MP3、M4A、ALAC、AAC、WAV、FLAC、AIFF、OGG、Opus、M4R</li>
+    <li>Apple Silicon 硬件加速：H.264 / HEVC / ProRes 走原生 VideoToolbox</li>
+    <li>批量队列、元数据保留、Fast Start、Security-Scoped Bookmark</li>
+  </ul>
+
+  <h2>联系方式</h2>
+  <ul>
+    <li>开发者：<strong>Aw</strong></li>
+    <li>邮箱：<code>wangbang@outlook.com</code></li>
+  </ul>
+
+  <footer>© 2026 Aw. All rights reserved.</footer>
+</main>
+</body>
+</html>
